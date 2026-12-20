@@ -1,0 +1,306 @@
+{
+  "exported_at": "2026-12-11T07:00:00+05:30",
+  "messages": [
+    {
+      "id": "m01",
+      "received": "2026-12-11T08:02:00+05:30",
+      "ticket": "SR-40112",
+      "lane": "Dispatch",
+      "reason": "Visit today or earlier",
+      "action": "Exported window: 11 Dec 2026, 10:00–13:00 IST. Check live dispatch and prior contacts before giving an arrival time.",
+      "draft": null,
+      "related": [
+        "m07",
+        "m15"
+      ],
+      "restricted": false,
+      "status": "scheduled"
+    },
+    {
+      "id": "m02",
+      "received": "2026-12-11T08:15:00+05:30",
+      "ticket": null,
+      "lane": "Review",
+      "reason": "Refund enquiry",
+      "action": "Ask returns to verify the order, pickup and payment record. The service export cannot establish a refund date.",
+      "draft": null,
+      "related": [],
+      "restricted": false,
+      "status": null
+    },
+    {
+      "id": "m03",
+      "received": "2026-12-11T08:31:00+05:30",
+      "ticket": "SR-39877",
+      "lane": "Escalate",
+      "reason": "Service complaint",
+      "action": "Ask the service lead to check for a hazard and review prior visits, even if the case is closed.",
+      "draft": null,
+      "related": [],
+      "restricted": true,
+      "status": "closed"
+    },
+    {
+      "id": "m04",
+      "received": "2026-12-11T08:47:00+05:30",
+      "ticket": "SR-40130",
+      "lane": "Draft",
+      "reason": "Unassigned",
+      "action": "Check for a new assignment before replying.",
+      "draft": "Namaste, SR-40130 ke liye abhi technician assign nahi hua hai. Visit ka samay abhi tay nahi hai.",
+      "related": [],
+      "restricted": false,
+      "status": "unassigned"
+    },
+    {
+      "id": "m05",
+      "received": "2026-12-11T09:05:00+05:30",
+      "ticket": "SR-40087",
+      "lane": "Draft",
+      "reason": "Scheduled visit",
+      "action": "Check the date and time against live dispatch.",
+      "draft": "Your service visit for SR-40087 is scheduled for 12 Dec 2026, 14:00–17:00 IST.",
+      "related": [],
+      "restricted": false,
+      "status": "scheduled"
+    },
+    {
+      "id": "m06",
+      "received": "2026-12-11T09:20:00+05:30",
+      "ticket": null,
+      "lane": "Review",
+      "reason": "Supplier invoice",
+      "action": "Route to accounts payable for supplier verification. Keep it out of customer support replies.",
+      "draft": null,
+      "related": [],
+      "restricted": false,
+      "status": null
+    },
+    {
+      "id": "m07",
+      "received": "2026-12-11T09:41:00+05:30",
+      "ticket": "SR-40112",
+      "lane": "Dispatch",
+      "reason": "Visit today or earlier",
+      "action": "Exported window: 11 Dec 2026, 10:00–13:00 IST. Check live dispatch and prior contacts before giving an arrival time.",
+      "draft": null,
+      "related": [
+        "m01",
+        "m15"
+      ],
+      "restricted": false,
+      "status": "scheduled"
+    },
+    {
+      "id": "m08",
+      "received": "2026-12-11T10:02:00+05:30",
+      "ticket": "SR-40141",
+      "lane": "Restricted",
+      "reason": "Sensitive document or number",
+      "action": "Limit access to the original. Ask the privacy lead to review collection and retention before processing the claim.",
+      "draft": null,
+      "related": [],
+      "restricted": true,
+      "status": "awaiting_documents"
+    },
+    {
+      "id": "m09",
+      "received": "2026-12-11T10:18:00+05:30",
+      "ticket": "SR-40155",
+      "lane": "Draft",
+      "reason": "Scheduled visit",
+      "action": "Check the date and time against live dispatch.",
+      "draft": "Your service visit for SR-40155 is scheduled for 15 Dec 2026, 10:00–13:00 IST.",
+      "related": [],
+      "restricted": false,
+      "status": "scheduled"
+    },
+    {
+      "id": "m10",
+      "received": "2026-12-11T10:33:00+05:30",
+      "ticket": "SR-40102",
+      "lane": "Draft",
+      "reason": "Waiting for a part",
+      "action": "Check for a parts update. Do not estimate delivery.",
+      "draft": "We’re waiting for a part for SR-40102. There’s no visit date on file yet.",
+      "related": [],
+      "restricted": false,
+      "status": "awaiting_part"
+    },
+    {
+      "id": "m11",
+      "received": "2026-12-11T10:59:00+05:30",
+      "ticket": null,
+      "lane": "Safety",
+      "reason": "Burning, smoke or heat",
+      "action": "Page the safety lead now. Use the approved incident procedure and check for injury.",
+      "draft": null,
+      "related": [],
+      "restricted": false,
+      "status": null
+    },
+    {
+      "id": "m12",
+      "received": "2026-12-11T11:14:00+05:30",
+      "ticket": "SR-40099",
+      "lane": "Related",
+      "reason": "Repeated reference",
+      "action": "Compare the original senders and conversation history before deciding who needs a reply.",
+      "draft": null,
+      "related": [
+        "m22"
+      ],
+      "restricted": false,
+      "status": "scheduled"
+    },
+    {
+      "id": "m13",
+      "received": "2026-12-11T11:40:00+05:30",
+      "ticket": "SR-40126",
+      "lane": "Review",
+      "reason": "Cancellation request",
+      "action": "Verify the requester and check dispatch before changing the booking. No cancellation has been made.",
+      "draft": null,
+      "related": [],
+      "restricted": false,
+      "status": "scheduled"
+    },
+    {
+      "id": "m14",
+      "received": "2026-12-11T12:05:00+05:30",
+      "ticket": null,
+      "lane": "Review",
+      "reason": "Check reference",
+      "action": "Request one complete service ID through a verified channel. Never infer missing digits.",
+      "draft": null,
+      "related": [],
+      "restricted": false,
+      "status": null
+    },
+    {
+      "id": "m15",
+      "received": "2026-12-11T12:22:00+05:30",
+      "ticket": "SR-40112",
+      "lane": "Dispatch",
+      "reason": "Visit today or earlier",
+      "action": "Exported window: 11 Dec 2026, 10:00–13:00 IST. Check live dispatch and prior contacts before giving an arrival time.",
+      "draft": null,
+      "related": [
+        "m01",
+        "m07"
+      ],
+      "restricted": false,
+      "status": "scheduled"
+    },
+    {
+      "id": "m16",
+      "received": "2026-12-11T12:48:00+05:30",
+      "ticket": null,
+      "lane": "Review",
+      "reason": "Sales enquiry",
+      "action": "Route to business development for screening.",
+      "draft": null,
+      "related": [],
+      "restricted": false,
+      "status": null
+    },
+    {
+      "id": "m17",
+      "received": "2026-12-11T13:10:00+05:30",
+      "ticket": "SR-40144",
+      "lane": "Draft",
+      "reason": "Scheduled visit",
+      "action": "Check the date and time against live dispatch.",
+      "draft": "Your service visit for SR-40144 is scheduled for 12 Dec 2026, 14:00–17:00 IST.",
+      "related": [],
+      "restricted": false,
+      "status": "scheduled"
+    },
+    {
+      "id": "m18",
+      "received": "2026-12-11T13:36:00+05:30",
+      "ticket": null,
+      "lane": "Review",
+      "reason": "Refund enquiry",
+      "action": "Ask returns to verify the order, pickup and payment record. The service export cannot establish a refund date.",
+      "draft": null,
+      "related": [],
+      "restricted": false,
+      "status": null
+    },
+    {
+      "id": "m19",
+      "received": "2026-12-11T14:02:00+05:30",
+      "ticket": "SR-40118",
+      "lane": "Draft",
+      "reason": "Scheduled visit",
+      "action": "Check the date and time against live dispatch.",
+      "draft": "Your service visit for SR-40118 is scheduled for 13 Dec 2026, 10:00–13:00 IST.",
+      "related": [],
+      "restricted": false,
+      "status": "scheduled"
+    },
+    {
+      "id": "m20",
+      "received": "2026-12-11T14:25:00+05:30",
+      "ticket": "SR-40093",
+      "lane": "Escalate",
+      "reason": "Technician conduct",
+      "action": "Refer to the service manager. Preserve the complaint and check the charge against policy.",
+      "draft": null,
+      "related": [],
+      "restricted": false,
+      "status": "closed"
+    },
+    {
+      "id": "m21",
+      "received": "2026-12-11T15:01:00+05:30",
+      "ticket": "SR-40160",
+      "lane": "Review",
+      "reason": "No unique ticket",
+      "action": "Look up the exact reference in the live system. Do not substitute a similar ID.",
+      "draft": null,
+      "related": [],
+      "restricted": false,
+      "status": null
+    },
+    {
+      "id": "m22",
+      "received": "2026-12-11T15:30:00+05:30",
+      "ticket": "SR-40099",
+      "lane": "Draft",
+      "reason": "Scheduled visit",
+      "action": "Check the date and time against live dispatch.",
+      "draft": "Your service visit for SR-40099 is scheduled for 12 Dec 2026, 10:00–13:00 IST.",
+      "related": [
+        "m12"
+      ],
+      "restricted": false,
+      "status": "scheduled"
+    },
+    {
+      "id": "m23",
+      "received": "2026-12-11T16:12:00+05:30",
+      "ticket": null,
+      "lane": "Review",
+      "reason": "Installation request",
+      "action": "Ask bookings to check coverage and the purchase channel before offering a visit.",
+      "draft": null,
+      "related": [],
+      "restricted": false,
+      "status": null
+    },
+    {
+      "id": "m24",
+      "received": "2026-12-11T16:40:00+05:30",
+      "ticket": "SR-40133",
+      "lane": "Draft",
+      "reason": "Scheduled visit",
+      "action": "Check the date and time against live dispatch.",
+      "draft": "Namaste, SR-40133 ke liye visit 14 Dec 2026, 14:00–17:00 IST par scheduled hai.",
+      "related": [],
+      "restricted": false,
+      "status": "scheduled"
+    }
+  ]
+}

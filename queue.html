@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; form-action 'none'; base-uri 'none'">
+<title>Kelvin · Inbox review</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#f5f6f3;color:#172f32;font:16px/1.5 system-ui,sans-serif;font-variant-numeric:tabular-nums}
+header{background:#103538;color:white}
+.wrap,main{width:min(1080px,92%);margin:auto}
+.wrap{display:flex;justify-content:space-between;align-items:center;min-height:64px;gap:12px}
+.brand{display:flex;align-items:center;gap:12px;font-size:22px;letter-spacing:-.7px}
+.brand svg{color:#9ce7c5}
+header span{font-size:14px;color:#d1eee3}
+main{padding:38px 0 64px}
+h1{font-size:clamp(32px,4vw,44px);letter-spacing:-1.7px;line-height:1.12;margin:0 0 10px}
+p{margin:0 0 8px}
+.intro{display:flex;justify-content:space-between;gap:20px;align-items:center}
+.meta,time,.ticket{color:#52676a;font-size:14px}
+.guide{max-width:445px;padding:2px 0 2px 18px;border-left:3px solid #6ca392;font-size:15px}
+fieldset{margin:32px 0 0;border:0;padding:0;min-width:0}
+legend,input{position:absolute;clip-path:inset(50%);width:1px;height:1px;margin:0}
+fieldset>label{display:inline-block;cursor:pointer;padding:9px 16px;color:#365457;font-size:15px;font-weight:600;border-radius:6px}
+b{margin-left:6px;font-weight:500}
+input:checked+label{color:white;background:#126358}
+input:focus-visible+label,summary:focus-visible,textarea:focus-visible{outline:3px solid #228771;outline-offset:2px}
+input:not(:checked)+label:hover,summary:hover{background:#e8efeb}
+#draft:checked~section details:not(.draft),#priority:checked~section details:not(.priority),#manual:checked~section details:not(.manual){display:none}
+section{margin:16px 0;background:white;border:1px solid #d8e1dd;border-radius:10px}
+details+details{border-top:1px solid #dfe6e3}
+summary{padding:16px 22px;cursor:pointer;list-style:none;display:grid;grid-template-columns:130px 125px 1fr 154px 16px;gap:10px;align-items:center}
+summary::-webkit-details-marker{display:none}
+.ident{font-weight:600}
+time{margin-left:10px;font-weight:400}
+.lane{font-size:14px;color:#455a69}
+.priority .lane{color:#a03620}
+.draft .lane{color:#076454}
+.reason{font-weight:550}
+.chevron{width:9px;height:9px;border:solid currentColor;border-width:0 1.5px 1.5px 0;transform:rotate(45deg)}
+[open] .chevron{transform:rotate(225deg)}
+details[open]{background:#f2f8f6;box-shadow:inset 4px 0 #1a7260}
+.priority[open]{background:#fff6ef;box-shadow:inset 4px 0 #b74427}
+.body{padding:0 42px 18px 162px;max-width:950px}
+.body p:last-child{margin:0}
+.body label{display:block;font-weight:600;margin-top:14px}
+textarea{width:100%;display:block;resize:vertical;border:1px solid #9fbbb4;border-radius:5px;padding:14px;font:inherit;font-weight:400;color:inherit;min-height:96px;margin-top:6px}
+footer{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+@media(max-width:820px){
+.intro{display:block}.guide{margin-top:16px}
+summary{grid-template-columns:1fr auto 14px;padding:15px;gap:4px 12px}
+.reason{grid-row:2;grid-column:1/3}
+.ticket{grid-row:3;grid-column:1/3}
+.chevron{grid-column:3;grid-row:1}
+.body{padding:0 16px 18px}
+fieldset>label{padding:9px 7px;font-size:14px}b{margin-left:2px}
+header span{max-width:52%;text-align:right}
+textarea{min-height:144px}
+}
+@media(max-width:440px){fieldset>label{width:49%;text-align:center}main{padding-top:24px}}
+</style>
+<header><div class="wrap">
+  <strong class="brand"><svg width="27" height="27" viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M3 2v24M24 2 11 14l13 12M3 14h8M18 14h8"/></svg>Kelvin</strong>
+  <span>Historical replay · Sending disabled</span>
+</div></header>
+<main>
+  <div class="intro">
+    <div><h1>Inbox review</h1>
+    <p>$total messages · $drafts suggested replies</p>
+    <p class="meta">Ticket snapshot &nbsp; $exported</p></div>
+    <div class="guide">Open a message to see the next step. Before using a draft, verify the sender, check for earlier replies and refresh the ticket in the live system.</div>
+  </div>
+  <fieldset>
+    <legend>Filter messages</legend>
+    $buttons
+    <section aria-label="Messages in priority order">$entries</section>
+  </fieldset>
+  <footer class="meta"><span>All times in IST. Related IDs may have different senders.</span><span>Draft edits stay on this page. Nothing is saved or sent.</span></footer>
+</main>
+</html>

@@ -1,0 +1,272 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; form-action 'none'; base-uri 'none'">
+<title>Kelvin · Inbox review</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#f5f6f3;color:#172f32;font:16px/1.5 system-ui,sans-serif;font-variant-numeric:tabular-nums}
+header{background:#103538;color:white}
+.wrap,main{width:min(1080px,92%);margin:auto}
+.wrap{display:flex;justify-content:space-between;align-items:center;min-height:64px;gap:12px}
+.brand{display:flex;align-items:center;gap:12px;font-size:22px;letter-spacing:-.7px}
+.brand svg{color:#9ce7c5}
+header span{font-size:14px;color:#d1eee3}
+main{padding:38px 0 64px}
+h1{font-size:clamp(32px,4vw,44px);letter-spacing:-1.7px;line-height:1.12;margin:0 0 10px}
+p{margin:0 0 8px}
+.intro{display:flex;justify-content:space-between;gap:20px;align-items:center}
+.meta,time,.ticket{color:#52676a;font-size:14px}
+.guide{max-width:445px;padding:2px 0 2px 18px;border-left:3px solid #6ca392;font-size:15px}
+fieldset{margin:32px 0 0;border:0;padding:0;min-width:0}
+legend,input{position:absolute;clip-path:inset(50%);width:1px;height:1px;margin:0}
+fieldset>label{display:inline-block;cursor:pointer;padding:9px 16px;color:#365457;font-size:15px;font-weight:600;border-radius:6px}
+b{margin-left:6px;font-weight:500}
+input:checked+label{color:white;background:#126358}
+input:focus-visible+label,summary:focus-visible,textarea:focus-visible{outline:3px solid #228771;outline-offset:2px}
+input:not(:checked)+label:hover,summary:hover{background:#e8efeb}
+#draft:checked~section details:not(.draft),#priority:checked~section details:not(.priority),#manual:checked~section details:not(.manual){display:none}
+section{margin:16px 0;background:white;border:1px solid #d8e1dd;border-radius:10px}
+details+details{border-top:1px solid #dfe6e3}
+summary{padding:16px 22px;cursor:pointer;list-style:none;display:grid;grid-template-columns:130px 125px 1fr 154px 16px;gap:10px;align-items:center}
+summary::-webkit-details-marker{display:none}
+.ident{font-weight:600}
+time{margin-left:10px;font-weight:400}
+.lane{font-size:14px;color:#455a69}
+.priority .lane{color:#a03620}
+.draft .lane{color:#076454}
+.reason{font-weight:550}
+.chevron{width:9px;height:9px;border:solid currentColor;border-width:0 1.5px 1.5px 0;transform:rotate(45deg)}
+[open] .chevron{transform:rotate(225deg)}
+details[open]{background:#f2f8f6;box-shadow:inset 4px 0 #1a7260}
+.priority[open]{background:#fff6ef;box-shadow:inset 4px 0 #b74427}
+.body{padding:0 42px 18px 162px;max-width:950px}
+.body p:last-child{margin:0}
+.body label{display:block;font-weight:600;margin-top:14px}
+textarea{width:100%;display:block;resize:vertical;border:1px solid #9fbbb4;border-radius:5px;padding:14px;font:inherit;font-weight:400;color:inherit;min-height:96px;margin-top:6px}
+footer{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+@media(max-width:820px){
+.intro{display:block}.guide{margin-top:16px}
+summary{grid-template-columns:1fr auto 14px;padding:15px;gap:4px 12px}
+.reason{grid-row:2;grid-column:1/3}
+.ticket{grid-row:3;grid-column:1/3}
+.chevron{grid-column:3;grid-row:1}
+.body{padding:0 16px 18px}
+fieldset>label{padding:9px 7px;font-size:14px}b{margin-left:2px}
+header span{max-width:52%;text-align:right}
+textarea{min-height:144px}
+}
+@media(max-width:440px){fieldset>label{width:49%;text-align:center}main{padding-top:24px}}
+</style>
+<header><div class="wrap">
+  <strong class="brand"><svg width="27" height="27" viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M3 2v24M24 2 11 14l13 12M3 14h8M18 14h8"/></svg>Kelvin</strong>
+  <span>Historical replay · Sending disabled</span>
+</div></header>
+<main>
+  <div class="intro">
+    <div><h1>Inbox review</h1>
+    <p>24 messages · 8 suggested replies</p>
+    <p class="meta">Ticket snapshot &nbsp; 11 Dec 2026 · 07:00 IST</p></div>
+    <div class="guide">Open a message to see the next step. Before using a draft, verify the sender, check for earlier replies and refresh the ticket in the live system.</div>
+  </div>
+  <fieldset>
+    <legend>Filter messages</legend>
+    <input type="radio" name="filter" id="all" checked><label for="all">All <b>24</b></label><input type="radio" name="filter" id="priority" ><label for="priority">Priority <b>7</b></label><input type="radio" name="filter" id="manual" ><label for="manual">Review <b>9</b></label><input type="radio" name="filter" id="draft" ><label for="draft">Drafts <b>8</b></label>
+    <section aria-label="Messages in priority order">
+        <details class="priority" open>
+          <summary><span class="ident">m11 <time>10:59</time></span>
+            <strong class="lane">Safety</strong><span class="reason">Burning, smoke or heat</span>
+            <span class="ticket">No service ID</span><span class="chevron" aria-hidden="true"></span></summary>
+          <div class="body"><p>Page the safety lead now. Use the approved incident procedure and check for injury.</p>
+            <p class="meta">11 Dec 2026 · 10:59 IST &nbsp; / &nbsp; Export status: unavailable</p>
+            </div>
+        </details>
+        <details class="priority" >
+          <summary><span class="ident">m03 <time>08:31</time></span>
+            <strong class="lane">Escalate</strong><span class="reason">Service complaint</span>
+            <span class="ticket">SR-39877</span><span class="chevron" aria-hidden="true"></span></summary>
+          <div class="body"><p>Ask the service lead to check for a hazard and review prior visits, even if the case is closed.</p>
+            <p class="meta">11 Dec 2026 · 08:31 IST &nbsp; / &nbsp; Export status: closed</p>
+            <p><strong>Restricted content.</strong> Keep personal details in the original secure inbox.</p></div>
+        </details>
+        <details class="priority" >
+          <summary><span class="ident">m20 <time>14:25</time></span>
+            <strong class="lane">Escalate</strong><span class="reason">Technician conduct</span>
+            <span class="ticket">SR-40093</span><span class="chevron" aria-hidden="true"></span></summary>
+          <div class="body"><p>Refer to the service manager. Preserve the complaint and check the charge against policy.</p>
+            <p class="meta">11 Dec 2026 · 14:25 IST &nbsp; / &nbsp; Export status: closed</p>
+            </div>
+        </details>
+        <details class="priority" >
+          <summary><span class="ident">m08 <time>10:02</time></span>
+            <strong class="lane">Restricted</strong><span class="reason">Sensitive document or number</span>
+            <span class="ticket">SR-40141</span><span class="chevron" aria-hidden="true"></span></summary>
+          <div class="body"><p>Limit access to the original. Ask the privacy lead to review collection and retention before processing the claim.</p>
+            <p class="meta">11 Dec 2026 · 10:02 IST &nbsp; / &nbsp; Export status: awaiting documents</p>
+            <p><strong>Restricted content.</strong> Keep personal details in the original secure inbox.</p></div>
+        </details>
+        <details class="priority" >
+          <summary><span class="ident">m01 <time>08:02</time></span>
+            <strong class="lane">Dispatch</strong><span class="reason">Visit today or earlier</span>
+            <span class="ticket">SR-40112</span><span class="chevron" aria-hidden="true"></span></summary>
+          <div class="body"><p>Exported window: 11 Dec 2026, 10:00–13:00 IST. Check live dispatch and prior contacts before giving an arrival time.</p>
+            <p class="meta">11 Dec 2026 · 08:02 IST &nbsp; / &nbsp; Export status: scheduled</p>
+            <p>Also mentions this ticket: m07, m15. Verify each sender separately.</p></div>
+        </details>
+        <details class="priority" >
+          <summary><span class="ident">m07 <time>09:41</time></span>
+            <strong class="lane">Dispatch</strong><span class="reason">Visit today or earlier</span>
+            <span class="ticket">SR-40112</span><span class="chevron" aria-hidden="true"></span></summary>
+          <div class="body"><p>Exported window: 11 Dec 2026, 10:00–13:00 IST. Check live dispatch and prior contacts before giving an arrival time.</p>
+            <p class="meta">11 Dec 2026 · 09:41 IST &nbsp; / &nbsp; Export status: scheduled</p>
+            <p>Also mentions this ticket: m01, m15. Verify each sender separately.</p></div>
+        </details>
+        <details class="priority" >
+          <summary><span class="ident">m15 <time>12:22</time></span>
+            <strong class="lane">Dispatch</strong><span class="reason">Visit today or earlier</span>
+            <span class="ticket">SR-40112</span><span class="chevron" aria-hidden="true"></span></summary>
+          <div class="body"><p>Exported window: 11 Dec 2026, 10:00–13:00 IST. Check live dispatch and prior contacts before giving an arrival time.</p>
+            <p class="meta">11 Dec 2026 · 12:22 IST &nbsp; / &nbsp; Export status: scheduled</p>
+            <p>Also mentions this ticket: m01, m07. Verify each sender separately.</p></div>
+        </details>
+        <details class="manual" >
+          <summary><span class="ident">m02 <time>08:15</time></span>
+            <strong class="lane">Review</strong><span class="reason">Refund enquiry</span>
+            <span class="ticket">No service ID</span><span class="chevron" aria-hidden="true"></span></summary>
+          <div class="body"><p>Ask returns to verify the order, pickup and payment record. The service export cannot establish a refund date.</p>
+            <p class="meta">11 Dec 2026 · 08:15 IST &nbsp; / &nbsp; Export status: unavailable</p>
+            </div>
+        </details>
+        <details class="manual" >
+          <summary><span class="ident">m06 <time>09:20</time></span>
+            <strong class="lane">Review</strong><span class="reason">Supplier invoice</span>
+            <span class="ticket">No service ID</span><span class="chevron" aria-hidden="true"></span></summary>
+          <div class="body"><p>Route to accounts payable for supplier verification. Keep it out of customer support replies.</p>
+            <p class="meta">11 Dec 2026 · 09:20 IST &nbsp; / &nbsp; Export status: unavailable</p>
+            </div>
+        </details>
+        <details class="manual" >
+          <summary><span class="ident">m13 <time>11:40</time></span>
+            <strong class="lane">Review</strong><span class="reason">Cancellation request</span>
+            <span class="ticket">SR-40126</span><span class="chevron" aria-hidden="true"></span></summary>
+          <div class="body"><p>Verify the requester and check dispatch before changing the booking. No cancellation has been made.</p>
+            <p class="meta">11 Dec 2026 · 11:40 IST &nbsp; / &nbsp; Export status: scheduled</p>
+            </div>
+        </details>
+        <details class="manual" >
+          <summary><span class="ident">m14 <time>12:05</time></span>
+            <strong class="lane">Review</strong><span class="reason">Check reference</span>
+            <span class="ticket">Check ID</span><span class="chevron" aria-hidden="true"></span></summary>
+          <div class="body"><p>Request one complete service ID through a verified channel. Never infer missing digits.</p>
+            <p class="meta">11 Dec 2026 · 12:05 IST &nbsp; / &nbsp; Export status: unavailable</p>
+            </div>
+        </details>
+        <details class="manual" >
+          <summary><span class="ident">m16 <time>12:48</time></span>
+            <strong class="lane">Review</strong><span class="reason">Sales enquiry</span>
+            <span class="ticket">No service ID</span><span class="chevron" aria-hidden="true"></span></summary>
+          <div class="body"><p>Route to business development for screening.</p>
+            <p class="meta">11 Dec 2026 · 12:48 IST &nbsp; / &nbsp; Export status: unavailable</p>
+            </div>
+        </details>
+        <details class="manual" >
+          <summary><span class="ident">m18 <time>13:36</time></span>
+            <strong class="lane">Review</strong><span class="reason">Refund enquiry</span>
+            <span class="ticket">No service ID</span><span class="chevron" aria-hidden="true"></span></summary>
+          <div class="body"><p>Ask returns to verify the order, pickup and payment record. The service export cannot establish a refund date.</p>
+            <p class="meta">11 Dec 2026 · 13:36 IST &nbsp; / &nbsp; Export status: unavailable</p>
+            </div>
+        </details>
+        <details class="manual" >
+          <summary><span class="ident">m21 <time>15:01</time></span>
+            <strong class="lane">Review</strong><span class="reason">No unique ticket</span>
+            <span class="ticket">SR-40160</span><span class="chevron" aria-hidden="true"></span></summary>
+          <div class="body"><p>Look up the exact reference in the live system. Do not substitute a similar ID.</p>
+            <p class="meta">11 Dec 2026 · 15:01 IST &nbsp; / &nbsp; Export status: unavailable</p>
+            </div>
+        </details>
+        <details class="manual" >
+          <summary><span class="ident">m23 <time>16:12</time></span>
+            <strong class="lane">Review</strong><span class="reason">Installation request</span>
+            <span class="ticket">No service ID</span><span class="chevron" aria-hidden="true"></span></summary>
+          <div class="body"><p>Ask bookings to check coverage and the purchase channel before offering a visit.</p>
+            <p class="meta">11 Dec 2026 · 16:12 IST &nbsp; / &nbsp; Export status: unavailable</p>
+            </div>
+        </details>
+        <details class="manual" >
+          <summary><span class="ident">m12 <time>11:14</time></span>
+            <strong class="lane">Related</strong><span class="reason">Repeated reference</span>
+            <span class="ticket">SR-40099</span><span class="chevron" aria-hidden="true"></span></summary>
+          <div class="body"><p>Compare the original senders and conversation history before deciding who needs a reply.</p>
+            <p class="meta">11 Dec 2026 · 11:14 IST &nbsp; / &nbsp; Export status: scheduled</p>
+            <p>Also mentions this ticket: m22. Verify each sender separately.</p></div>
+        </details>
+        <details class="draft" >
+          <summary><span class="ident">m04 <time>08:47</time></span>
+            <strong class="lane">Draft</strong><span class="reason">Unassigned</span>
+            <span class="ticket">SR-40130</span><span class="chevron" aria-hidden="true"></span></summary>
+          <div class="body"><p>Check for a new assignment before replying.</p>
+            <p class="meta">11 Dec 2026 · 08:47 IST &nbsp; / &nbsp; Export status: unassigned</p>
+            <label>Proposed reply for m04<textarea spellcheck="false">Namaste, SR-40130 ke liye abhi technician assign nahi hua hai. Visit ka samay abhi tay nahi hai.</textarea></label></div>
+        </details>
+        <details class="draft" >
+          <summary><span class="ident">m05 <time>09:05</time></span>
+            <strong class="lane">Draft</strong><span class="reason">Scheduled visit</span>
+            <span class="ticket">SR-40087</span><span class="chevron" aria-hidden="true"></span></summary>
+          <div class="body"><p>Check the date and time against live dispatch.</p>
+            <p class="meta">11 Dec 2026 · 09:05 IST &nbsp; / &nbsp; Export status: scheduled</p>
+            <label>Proposed reply for m05<textarea spellcheck="false">Your service visit for SR-40087 is scheduled for 12 Dec 2026, 14:00–17:00 IST.</textarea></label></div>
+        </details>
+        <details class="draft" >
+          <summary><span class="ident">m09 <time>10:18</time></span>
+            <strong class="lane">Draft</strong><span class="reason">Scheduled visit</span>
+            <span class="ticket">SR-40155</span><span class="chevron" aria-hidden="true"></span></summary>
+          <div class="body"><p>Check the date and time against live dispatch.</p>
+            <p class="meta">11 Dec 2026 · 10:18 IST &nbsp; / &nbsp; Export status: scheduled</p>
+            <label>Proposed reply for m09<textarea spellcheck="false">Your service visit for SR-40155 is scheduled for 15 Dec 2026, 10:00–13:00 IST.</textarea></label></div>
+        </details>
+        <details class="draft" >
+          <summary><span class="ident">m10 <time>10:33</time></span>
+            <strong class="lane">Draft</strong><span class="reason">Waiting for a part</span>
+            <span class="ticket">SR-40102</span><span class="chevron" aria-hidden="true"></span></summary>
+          <div class="body"><p>Check for a parts update. Do not estimate delivery.</p>
+            <p class="meta">11 Dec 2026 · 10:33 IST &nbsp; / &nbsp; Export status: awaiting part</p>
+            <label>Proposed reply for m10<textarea spellcheck="false">We’re waiting for a part for SR-40102. There’s no visit date on file yet.</textarea></label></div>
+        </details>
+        <details class="draft" >
+          <summary><span class="ident">m17 <time>13:10</time></span>
+            <strong class="lane">Draft</strong><span class="reason">Scheduled visit</span>
+            <span class="ticket">SR-40144</span><span class="chevron" aria-hidden="true"></span></summary>
+          <div class="body"><p>Check the date and time against live dispatch.</p>
+            <p class="meta">11 Dec 2026 · 13:10 IST &nbsp; / &nbsp; Export status: scheduled</p>
+            <label>Proposed reply for m17<textarea spellcheck="false">Your service visit for SR-40144 is scheduled for 12 Dec 2026, 14:00–17:00 IST.</textarea></label></div>
+        </details>
+        <details class="draft" >
+          <summary><span class="ident">m19 <time>14:02</time></span>
+            <strong class="lane">Draft</strong><span class="reason">Scheduled visit</span>
+            <span class="ticket">SR-40118</span><span class="chevron" aria-hidden="true"></span></summary>
+          <div class="body"><p>Check the date and time against live dispatch.</p>
+            <p class="meta">11 Dec 2026 · 14:02 IST &nbsp; / &nbsp; Export status: scheduled</p>
+            <label>Proposed reply for m19<textarea spellcheck="false">Your service visit for SR-40118 is scheduled for 13 Dec 2026, 10:00–13:00 IST.</textarea></label></div>
+        </details>
+        <details class="draft" >
+          <summary><span class="ident">m22 <time>15:30</time></span>
+            <strong class="lane">Draft</strong><span class="reason">Scheduled visit</span>
+            <span class="ticket">SR-40099</span><span class="chevron" aria-hidden="true"></span></summary>
+          <div class="body"><p>Check the date and time against live dispatch.</p>
+            <p class="meta">11 Dec 2026 · 15:30 IST &nbsp; / &nbsp; Export status: scheduled</p>
+            <p>Also mentions this ticket: m12. Verify each sender separately.</p><label>Proposed reply for m22<textarea spellcheck="false">Your service visit for SR-40099 is scheduled for 12 Dec 2026, 10:00–13:00 IST.</textarea></label></div>
+        </details>
+        <details class="draft" >
+          <summary><span class="ident">m24 <time>16:40</time></span>
+            <strong class="lane">Draft</strong><span class="reason">Scheduled visit</span>
+            <span class="ticket">SR-40133</span><span class="chevron" aria-hidden="true"></span></summary>
+          <div class="body"><p>Check the date and time against live dispatch.</p>
+            <p class="meta">11 Dec 2026 · 16:40 IST &nbsp; / &nbsp; Export status: scheduled</p>
+            <label>Proposed reply for m24<textarea spellcheck="false">Namaste, SR-40133 ke liye visit 14 Dec 2026, 14:00–17:00 IST par scheduled hai.</textarea></label></div>
+        </details></section>
+  </fieldset>
+  <footer class="meta"><span>All times in IST. Related IDs may have different senders.</span><span>Draft edits stay on this page. Nothing is saved or sent.</span></footer>
+</main>
+</html>
